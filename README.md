@@ -241,7 +241,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-Your Name
+Shalini Saloni
 
 ## 🙏 Acknowledgments
 
